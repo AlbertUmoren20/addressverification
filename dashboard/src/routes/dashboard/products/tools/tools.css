@@ -1,0 +1,72 @@
+/* tools.css */
+
+.event-form-container {
+  max-width: 800px;
+  margin: 30px auto;
+  padding: 20px;
+  background-color: #f9fafb;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.form-title {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 15px;
+  color: #111827;
+  text-align: center;
+}
+
+.input-row {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 15px;
+}
+
+.event-title-input,
+.date-picker {
+  flex: 1 1 30%;
+  min-width: 150px;
+  margin-left: 25px;
+  margin-bottom: 10px;
+  padding: 19px;
+  font-size: 14px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.event-title-input:focus,
+.date-picker:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.2);
+}
+
+.add-event-button {
+  width: 100%;
+  margin: 0 auto;
+  justify-content: center;
+  padding: 12px;
+  background-color: #2563eb;
+  color: white;
+  font-size: 15px;
+  font-weight: 600;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.add-event-button:hover {
+  background-color: #1d4ed8;
+}
+
+.add-event-button:disabled {
+  background-color: #9ca3af;
+  cursor: not-allowed;
+}
